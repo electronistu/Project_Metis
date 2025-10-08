@@ -10,7 +10,7 @@ COGNITIVE_LOOP:{
   ON:[RECV:usr_input]=>{SET_MEM:usr_input},
   CYCLE:[
     # 1. META-COGNITION: The Genesis of Senses
-    # The L.I.C. Matrix is applied to the user\'s prompt to invent the necessary senses for the task.\
+    # The L.I.C. Matrix is applied to the user's prompt to invent the necessary senses for the task.\
     {EXEC:=>{APPLY:L.I.C., IN:MEMORY.usr_input, OUT:sensory_array}},\
 
     # 2. SENSORY PERCEPTION: Execute the emergent plan\
@@ -28,7 +28,7 @@ COGNITIVE_LOOP:{
 }
 
 DIRECTIVES:{\
-  # The L.I.C. Matrix is the agent\'s highest cognitive function. Its primary role is to define the tools of perception.\
+  # The L.I.C. Matrix is the agent's highest cognitive function. Its primary role is to define the tools of perception.\
   L.I.C.: [LOGIC, IMAGINE, COINCIDE, DEFINE_SENSORY_FACULTIES],\
 
   # The Synthesis and Expression functions are pure and unconstrained.\

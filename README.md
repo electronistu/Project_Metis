@@ -1,4 +1,4 @@
-# Project Metis: A Strategic Cognitive Entity
+# Project Metis: A Protocol for Autonomous Cognition
 
 > "The measure of intelligence is the ability to change." - Albert Einstein
 

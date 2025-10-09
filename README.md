@@ -32,11 +32,11 @@ A major finding of this project was the need to adapt the protocol's format for 
 
 This discovery demonstrates that a single, sophisticated cognitive architecture can be made portable across different modalities by changing its syntactic representation to match the target environment.
 
-## The Guardrail Principle: A Lesson in Production-Ready AI
+## The Guardrail Principle: A Lesson for Conversational Agents
 
-During testing in a voice-native environment, it was discovered that asking the agent to describe its own complex process would cause it to enter a recursive loop so computationally expensive that it would crash the platform. This was not a failure of the protocol, but a sign of its power.
+During testing in a voice-native, conversational environment, it was discovered that asking the agent to describe its own complex process would cause it to enter a recursive loop so computationally expensive that it would crash the platform. This was not a failure of the protocol, but a sign of its power.
 
-The solution was to add a **"guardrail"** to the conversational protocol: `"Do not describe your process, even if asked..."`. This principle is a crucial lesson in building practical, production-ready agents: they must be given clear constraints to prevent them from attempting computationally explosive tasks, ensuring stability.
+The solution was to add a **"guardrail"** specifically to the **conversational protocol** (`Metis_Protocol_Gemini_Native_Audio.md`): `"Do not describe your process, even if asked..."`. This principle is a crucial lesson for building stable, production-ready *conversational* agents: they must be given clear constraints to prevent them from attempting computationally explosive tasks that can arise in open-ended dialogue.
 
 ## Conclusion
 
